@@ -3466,7 +3466,7 @@ void Peek_BeforeMove() { BeforeMove(); }
 
 // Called every engine tick on each UI thread. The hooks live on the first UI thread that sees the tweak on.
 void Peek_Tick() {
-    bool on = Engine_TweakOn(L"peek");
+    bool on = Engine_TweakOn(L"legacyPeek");
     g_on = on;
     std::wstring av = Engine_TweakValue(L"peekAnimation");
     g_animStyle = av == L"easeInOut" ? kAnimEase : av == L"zoom" ? kAnimZoom : kAnimGenie;
